@@ -5,9 +5,9 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 Flutter iOS plugin wrapping libcurl-impersonate.
                        DESC
-  s.homepage         = 'https://github.com/carter/curl_impersonate_dart'
+  s.homepage         = 'https://github.com/ficshelf-app/curl_impersonate_dart'
   s.license          = { :type => 'MIT' }
-  s.author           = { 'Carter' => 'carter@example.com' }
+  s.author           = { 'ficshelf' => 'noreply@ficshelf.app' }
 
   # Fetch the framework during pod install.
   # NOTE: keep the version in sync with ext.curlImpersonateVersion in
